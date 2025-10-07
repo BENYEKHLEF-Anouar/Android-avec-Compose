@@ -25,6 +25,7 @@ fun MainScreen(modifier: Modifier = Modifier) {
     ) {
         DireBonjourSection()   // Children composables that the Column will display
         CompteurSection()
+        AvatarWithBadge()
     }
 
 
